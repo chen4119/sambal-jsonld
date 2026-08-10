@@ -34,7 +34,7 @@
     "luxon": "1.25.0"
   },
   "devDependencies": {
-    "@babel/core": "7.11.6",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.11.5",
     "@babel/preset-typescript": "7.10.4",
     "@types/jest": "25.2.1",
